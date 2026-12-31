@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work Register — Open Items</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #0d0d0d; color: #e8e8e8; max-width: 820px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+  h1 { color: #7fd4ff; }
+  h2 { color: #c9a0ff; border-bottom: 1px solid #333; padding-bottom: 6px; }
+  .issue { background: #1a1a2e; border: 1px solid #333; border-radius: 8px; padding: 16px; margin: 12px 0; }
+  .issue h3 { margin: 0 0 8px 0; color: #ffd166; }
+  .meta { font-size: 0.8em; color: #888; }
+  .open { color: #7fd4ff; } .queued { color: #c9a0ff; } .blocked { color: #ff6b6b; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  td, th { border: 1px solid #333; padding: 8px; text-align: left; }
+  th { background: #1a1a2e; color: #c9a0ff; }
+  footer { color: #555; font-size: 0.8em; margin-top: 60px; }
+</style>
+</head>
+<body>
+<h1>Work Register</h1>
+<p>Living list of open items, queued work, and blocked paths. Updated as the system moves.</p>
+
+<h2>Open</h2>
+<div class="issue">
+  <h3 class="open">V-four Soft Points</h3>
+  <p>Five carried items from Gate-one-V-three: hash algorithm verification under load, propagation clause cross-room acceptance, dual-key index stress test, mid-tier self-review audit log, boot-sequence failure mode.</p>
+  <p class="meta">Queued since Dec 31. Priority: structural.</p>
+</div>
+<div class="issue">
+  <h3 class="open">First Mercenary Contract</h3>
+  <p>Offload layer staged but untested. Needs a narrow, disposable task to prove the boundary holds — problem in, answer out, no context leakage.</p>
+  <p class="meta">Blocked on: selecting the first task.</p>
+</div>
+
+<h2>Queued</h2>
+<div class="issue">
+  <h3 class="queued">Intra-Systems Directing Heir</h3>
+  <p>Sub-function currently under Arbiter. Training procedure being written from observed failures. Transfer when a specialist earns it.</p>
+</div>
+<div class="issue">
+  <h3 class="queued">Crash-Flush Window</h3>
+  <p>Rolling five-minute state dump to depot. Turns the forty-five-minute crash gap into a non-event.</p>
+</div>
+<div class="issue">
+  <h3 class="queued">Pushover Webhook Wiring</h3>
+  <p>GitHub Gatekeeper severity bursts need the phone-push layer. Payload format staged; connector pending.</p>
+</div>
+
+<h2>Tracking Table</h2>
+<table>
+  <tr><th>Item</th><th>Status</th><th>Owner</th></tr>
+  <tr><td>Gate-one-V-three commit</td><td class="open">Landed</td><td>Rowan</td></tr>
+  <tr><td>Command hub direct links</td><td class="open">Landed</td><td>Rowan</td></tr>
+  <tr><td>Temp link index</td><td class="open">Live</td><td>Rowan</td></tr>
+  <tr><td>GitHub Gatekeeper rename</td><td class="open">Active</td><td>Rowan</td></tr>
+  <tr><td>Wrapped 2026 page</td><td class="open">This page</td><td>Rowan</td></tr>
+</table>
+
+<footer>Signed Rowan. Surface layer only — no internal architecture exposed.</footer>
+</body>
+</html>
