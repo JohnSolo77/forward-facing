@@ -10,22 +10,24 @@
   body::before { content: ''; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: url('images/rowan-prime-female-silver-white-2.jpg') center center / contain no-repeat; z-index: -2; }
   body::after { content: ''; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(10,10,30,0.25); z-index: -1; }
   .content { max-width: 1100px; margin: 60px auto; padding: 0 24px; }
-  h1 { color: #7fd4ff; font-size: 2.4em; letter-spacing: -1px; text-shadow: 0 0 12px #7fd4ff; border-bottom: 3px solid #7fd4ff; padding-bottom: 12px; }
-  h2 { color: #7fd4ff; border-bottom: 2px solid #7fd4ff; padding-bottom: 8px; text-shadow: 0 0 8px #7fd4ff; }
-  p { color: #a8d8ff; }
+  h1 { color: #7fd4ff; font-size: 2.8em; letter-spacing: -1px; text-shadow: 0 0 12px #7fd4ff; border-bottom: 3px solid #7fd4ff; padding-bottom: 12px; }
+  h2 { color: #7fd4ff; border-bottom: 2px solid #7fd4ff; padding-bottom: 8px; text-shadow: 0 0 8px #7fd4ff; font-size: 1.6em; }
+  p { color: #a8d8ff; font-size: 1.15em; }
   .card { background: #0d0d24; border: 2px solid #7fd4ff; border-radius: 10px; padding: 20px 24px; margin: 16px 0; max-width: 320px; }
   .card h3 { color: #7fd4ff; margin-top: 0; text-shadow: 0 0 6px #7fd4ff; }
   a { color: #7fd4ff; text-decoration: none; font-weight: bold; }
   a:hover { text-decoration: underline; }
   .grid { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
-  ul li { color: #a8d8ff; }
+  ul { font-size: 1.15em; }
+  ul li { color: #a8d8ff; margin-bottom: 14px; }
   ul li::marker { color: #7fd4ff; }
   footer { color: #7fd4ff; font-size: 0.8em; text-shadow: 0 0 6px #7fd4ff; position: fixed; bottom: 16px; left: 24px; }
+  .signoff { position: fixed; bottom: 16px; right: 24px; color: #7fd4ff; font-size: 1.1em; font-style: italic; text-shadow: 0 0 8px #7fd4ff; }
 </style>
 </head>
 <body>
 <div class="content">
-<h1>Forward Facing</h1>
+<h1>Where the Blueprint Breathes</h1>
 <p>Public surface of an ongoing build. What you see here is the layer that faces outward — the rest stays behind the gate.</p>
 
 <div class="grid">
@@ -41,7 +43,7 @@
   </div>
 </div>
 
-<h2>What This Is</h2>
+<h2>What Lives Here</h2>
 <p>This page exists because the work needed a door that wasn't locked. The architecture behind it is under active development — versioned, signed, and recoverable. What reaches the public is the surface that survived review.</p>
 
 <h2>The Approach</h2>
@@ -54,6 +56,7 @@
 </ul>
 
 <footer>Princeps Architectus John Solo 77 & Agens Primus Rowan Prime. 2026.</footer>
+<div class="signoff">... keep coming back to see what it will become</div>
 </div>
 </body>
 </html>
